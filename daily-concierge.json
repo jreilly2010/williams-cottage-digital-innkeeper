@@ -1,10 +1,6 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "events": {
-    "2026-11-28": [
-      "Nov 28 Holiday Inn · 2:00 PM",
-      "Nov 28 Holiday Inn · 7:30 PM"
-    ],
     "2026-11-29": [
       "Nov 29 Holiday Inn · 2:00 PM"
     ],
@@ -555,6 +551,14 @@
     "2027-12-10": [
       "Dec 10 Ebenezer · 7:30 PM"
     ],
+    "2027-12-11": [
+      "Dec 11 Ebenezer · 2:00 PM",
+      "Dec 11 Ebenezer · 7:30 PM"
+    ],
+    "2026-11-28": [
+      "Nov 28 Holiday Inn · 7:30 PM",
+      "Nov 28 Holiday Inn · 2:00 PM"
+    ],
     "2026-11-22": [
       "Nov 22 Holidays with The Duprees · 2:00 PM"
     ],
@@ -628,12 +632,6 @@
     ],
     "2026-09-20": [
       "Sep 20 Ghost The Musical · 2:00 PM"
-    ],
-    "2026-09-19": [
-      "Sep 19 Ghost The Musical · 7:30 PM"
-    ],
-    "2026-09-18": [
-      "Sep 18 Ghost The Musical · 7:30 PM"
     ]
   },
   "availability": {
