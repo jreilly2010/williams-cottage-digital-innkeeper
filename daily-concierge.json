@@ -1,9 +1,6 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "events": {
-    "2026-12-04": [
-      "Dec 4 Holiday Inn · 7:30 PM"
-    ],
     "2026-12-05": [
       "Dec 5 Holiday Inn · 2:00 PM",
       "Dec 5 Holiday Inn · 7:30 PM"
@@ -555,6 +552,12 @@
     "2027-12-16": [
       "Dec 16 Ebenezer · 2:00 PM"
     ],
+    "2027-12-17": [
+      "Dec 17 Ebenezer · 7:30 PM"
+    ],
+    "2026-12-04": [
+      "Dec 4 Holiday Inn · 7:30 PM"
+    ],
     "2026-12-03": [
       "Dec 3 Holiday Inn · 2:00 PM"
     ],
@@ -632,8 +635,7 @@
       "Sep 25 Comedy night · 7:30 PM"
     ],
     "2026-09-24": [
-      "Sep 24 Vanities: The Musical · 7:30 PM",
-      "Sep 24 Vanities: The Musical · 2:00 PM"
+      "Sep 24 Vanities: The Musical · 7:30 PM"
     ]
   },
   "availability": {
